@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.anantrajaashray2.com/sitemap.xml
+
+# Disallow admin/internal paths
+Disallow: /documents/
+
+# Allow all HTML pages
+Allow: /*.html$
+
+# Allow CSS and JS
+Allow: /css/
+Allow: /js/
+
+# Allow images for indexing
+Allow: /images/
