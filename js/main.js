@@ -402,11 +402,11 @@ document.querySelectorAll('.yt-player').forEach(function(player) {
         var wrapper = this;
         // Try iframe embed first (works on hosted sites)
         if (window.location.protocol !== 'file:') {
-            wrapper.innerHTML = '<iframe src="https://www.youtube.com/embed/RnxNZxWf7pg?autoplay=1&rel=0" title="Anant Raj Aashray II - Project Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border-radius:20px;"></iframe>';
+            wrapper.innerHTML = '<iframe src="https://www.youtube.com/embed/8844uN2ECBI?autoplay=1&rel=0" title="Anant Raj Aashray II - Project Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border-radius:20px;"></iframe>';
             wrapper.style.cursor = 'default';
         } else {
             // Fallback for local file:// - open YouTube directly
-            window.open('https://www.youtube.com/watch?v=RnxNZxWf7pg', '_blank');
+            window.open('https://www.youtube.com/watch?v=8844uN2ECBI', '_blank');
         }
     });
 

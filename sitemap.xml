@@ -1,63 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://www.anantrajaashray2.com/</loc>
-        <lastmod>2026-03-26</lastmod>
+        <lastmod>2026-03-27</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://www.anantrajaashray2.com/images/hero-bg.jpg</image:loc>
+            <image:title>Anant Raj Aashray II - Affordable 2 BHK Apartments Tirupati</image:title>
+        </image:image>
     </url>
     <url>
         <loc>https://www.anantrajaashray2.com/about.html</loc>
-        <lastmod>2026-03-26</lastmod>
+        <lastmod>2026-03-27</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://www.anantrajaashray2.com/images/gallery-3.jpg</image:loc>
+            <image:title>Anant Raj Limited - 60+ Years of Excellence</image:title>
+        </image:image>
     </url>
     <url>
         <loc>https://www.anantrajaashray2.com/highlights.html</loc>
-        <lastmod>2026-03-26</lastmod>
+        <lastmod>2026-03-27</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.anantrajaashray2.com/floor-plans.html</loc>
-        <lastmod>2026-03-26</lastmod>
+        <lastmod>2026-03-27</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://www.anantrajaashray2.com/images/floor-plan-3d.jpg</image:loc>
+            <image:title>3D Floor Plan - 2 BHK 637 Sq.ft. Apartment</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.anantrajaashray2.com/images/floor-plan-2d.jpg</image:loc>
+            <image:title>2D Floor Plan - 2 BHK 637 Sq.ft. Apartment</image:title>
+        </image:image>
     </url>
     <url>
         <loc>https://www.anantrajaashray2.com/gallery.html</loc>
-        <lastmod>2026-03-26</lastmod>
+        <lastmod>2026-03-27</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
+        <image:image>
+            <image:loc>https://www.anantrajaashray2.com/images/gallery-1.jpg</image:loc>
+            <image:title>Construction Progress - Anant Raj Aashray II</image:title>
+        </image:image>
     </url>
     <url>
         <loc>https://www.anantrajaashray2.com/amenities.html</loc>
-        <lastmod>2026-03-26</lastmod>
+        <lastmod>2026-03-27</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.anantrajaashray2.com/payment-plan.html</loc>
-        <lastmod>2026-03-26</lastmod>
+        <lastmod>2026-03-27</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.anantrajaashray2.com/emi-calculator.html</loc>
-        <lastmod>2026-03-26</lastmod>
+        <lastmod>2026-03-27</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://www.anantrajaashray2.com/contact.html</loc>
-        <lastmod>2026-03-26</lastmod>
+        <lastmod>2026-03-27</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://www.anantrajaashray2.com/location.html</loc>
-        <lastmod>2026-03-26</lastmod>
+        <lastmod>2026-03-27</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://www.anantrajaashray2.com/images/tirumala-hills.jpg</image:loc>
+            <image:title>Location - Opposite Tirupati International Airport</image:title>
+        </image:image>
     </url>
 </urlset>
