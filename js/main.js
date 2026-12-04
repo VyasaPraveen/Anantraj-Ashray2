@@ -90,7 +90,7 @@ document.addEventListener('DOMContentLoaded', function() {
         galleryItems.forEach(item => {
             item.addEventListener('click', function() {
                 const img = this.querySelector('img');
-                lightboxImg.src = img.src;
+                lightboxImg.src = this.getAttribute('data-src') || img.src;
                 lightbox.classList.add('active');
                 document.body.style.overflow = 'hidden';
             });
@@ -232,8 +232,9 @@ document.addEventListener('DOMContentLoaded', function() {
             if (interest) whatsappMsg += `🏠 *Interest:* ${interest}\n`;
             if (message) whatsappMsg += `💬 *Message:* ${message}`;
 
-            // Open WhatsApp
-            window.open(`https://wa.me/917997509777?text=${encodeURIComponent(whatsappMsg)}`, '_blank');
+            // Open WhatsApp (with popup-blocker fallback), then reset the form
+            openWhatsApp(`https://wa.me/917997509777?text=${encodeURIComponent(whatsappMsg)}`);
+            contactForm.reset();
         });
     }
     
@@ -330,14 +331,23 @@ document.addEventListener('DOMContentLoaded', function() {
 // HELPER FUNCTIONS (Global)
 // ================================================
 
+// Open a WhatsApp deep link. If a popup blocker prevents the new tab,
+// fall back to navigating the current tab so the enquiry is never lost.
+function openWhatsApp(url) {
+    const win = window.open(url, '_blank');
+    if (!win || win.closed || typeof win.closed === 'undefined') {
+        window.location.href = url;
+    }
+}
+
 // Open lightbox from inline onclick
 function openLightbox(element) {
     const img = element.querySelector('img');
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.getElementById('lightbox-img');
-    
+
     if (lightbox && lightboxImg) {
-        lightboxImg.src = img.src;
+        lightboxImg.src = element.getAttribute('data-src') || img.src;
         lightbox.classList.add('active');
         document.body.style.overflow = 'hidden';
     }
@@ -386,7 +396,7 @@ function showFloorPlan(type) {
             if (name && phone) {
                 const message = `Hi, I'm interested in Anant Raj Aashray II, Tirupati.\n\nName: ${name}\nPhone: ${phone}\n\nPlease share more details.`;
                 const whatsappURL = `https://wa.me/917997509777?text=${encodeURIComponent(message)}`;
-                window.open(whatsappURL, '_blank');
+                openWhatsApp(whatsappURL);
 
                 // Clear form
                 document.getElementById('footerName').value = '';

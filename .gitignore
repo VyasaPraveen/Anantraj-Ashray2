@@ -1,0 +1,13 @@
+# OS / editor cruft
+Thumbs.db
+ehthumbs.db
+.DS_Store
+Desktop.ini
+*~
+
+# Archives / build artifacts
+*.zip
+*.rar
+
+# Local notes
+*.local
