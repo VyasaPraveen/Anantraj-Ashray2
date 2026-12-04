@@ -33,6 +33,16 @@ aashray-website/
 
 ## 🚀 How to Host This Website
 
+> ⚠️ **Before you upload — do NOT publish the `.git` folder.**
+> This project is a git repository. The hidden `.git/` folder contains your full
+> source history and must never be exposed on the live site. When uploading:
+> - **FTP / cPanel File Manager:** upload only the site files (HTML, `css/`, `js/`,
+>   `images/`, `documents/`, `sitemap.xml`, `robots.txt`, `.htaccess`). Skip `.git/`.
+> - **Netlify drag-and-drop:** drag the individual files/folders, NOT the whole repo
+>   folder — or better, connect the GitHub repo so Netlify builds a clean publish dir.
+> The included `.htaccess` blocks `/.git` access on Apache hosts as a safety net, but
+> the cleanest fix is to simply not upload it.
+
 ### Option 1: Simple Hosting (Recommended for Beginners)
 
 1. **Hostinger / GoDaddy / Bluehost:**

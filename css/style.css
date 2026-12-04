@@ -2,8 +2,8 @@
    ANANT RAJ AASHRAY II - COMPLETE WEBSITE STYLES
    ================================================ */
 
-/* Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+/* Google Fonts are loaded via <link rel="preconnect"> + <link rel="stylesheet">
+   in each page's <head> (non-render-blocking) instead of a CSS @import. */
 
 /* CSS Variables */
 :root {
@@ -2137,4 +2137,54 @@ h1, h2, h3, h4, h5, h6 {
         width: 24px;
         height: 24px;
     }
+}
+
+/* ================================================
+   COOKIE CONSENT BANNER
+   ================================================ */
+.cookie-consent {
+    position: fixed;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    z-index: 9999;
+    max-width: 640px;
+    margin: 0 auto;
+    background: #0a1628;
+    color: #fff;
+    border: 1px solid rgba(212, 168, 83, 0.5);
+    border-radius: 14px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    padding: 20px 22px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+.cookie-consent .cc-text { margin: 0; flex: 1 1 320px; }
+.cookie-consent a { color: #d4a853; text-decoration: underline; }
+.cookie-consent .cc-actions { display: flex; gap: 10px; flex-shrink: 0; }
+.cookie-consent .cc-btn {
+    cursor: pointer;
+    border-radius: 50px;
+    padding: 10px 22px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background: transparent;
+    color: #fff;
+    transition: all 0.25s ease;
+}
+.cookie-consent .cc-btn.cc-accept {
+    background: linear-gradient(135deg, #d4a853, #b8923f);
+    color: #0a1628;
+    border-color: transparent;
+}
+.cookie-consent .cc-btn:hover { transform: translateY(-2px); }
+@media (max-width: 540px) {
+    .cookie-consent { flex-direction: column; align-items: stretch; text-align: center; }
+    .cookie-consent .cc-actions { justify-content: center; }
 }
